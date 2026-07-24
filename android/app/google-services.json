@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "822318167853",
+    "project_id": "lotus-cipher-family",
+    "storage_bucket": "lotus-cipher-family.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:822318167853:android:928a010a858fffe39345a4",
+        "android_client_info": {
+          "package_name": "com.example.lotus_cipher"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJv-8DaIm8HDyW3Tf5wrl20dpyJhiaGqQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
